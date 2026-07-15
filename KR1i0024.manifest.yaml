@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1i0024/v1
 canonical_location: https://kanripo.org/bkk/KR1i0024/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 樂社大義一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1i0024_001.yaml, hash: 'sha256:4eaede17b4b7e1a5a50a0f9219d8dda68fac8262fe9c633e5b295db7dbd465dc'}
+  - {seq: 1, filename: KR1i0024_001.yaml, hash: 'sha256:befadd5c3db382f20326dc380af392e64e8ecb7065e9fdd03f8385b96e8c36e3'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1i0024_001.markers.yaml, hash: 'sha256:aeeca92e2e5a6e81bfa66bc169250d315794df223621874b5fc47748a736fb54'}
+  - {seq: 1, role: markers, filename: assets/KR1i0024_001.markers.yaml, hash: 'sha256:c7ec4e68246470feb062fab1d0cd8a2b50e170dd15c3a1811673a0a62348dd42'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 樂社大義
   type: section
   level: 1
-hash: sha256:d391b52bd0b93d929eee6e1cab227babbfd5b75b9c361b1262bb22dbe942693b
+hash: sha256:1960ac635b6a457613dde0b6f883c0b5e7ed9d484554ad647eb956f389155c72
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
